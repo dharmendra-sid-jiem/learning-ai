@@ -1,0 +1,2 @@
+# learning-ai
+Self Development
